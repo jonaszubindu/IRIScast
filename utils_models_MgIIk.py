@@ -1,5 +1,9 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
+# © 2023-2024, University of Bern, Astronomical Institute, Jonas Zbinden
+# This source code is licensed under the MIT license found in the LICENSE file
+# in the root directory of this source tree.
+
 """
 Created on Wed Aug  4 16:07:11 2021
 

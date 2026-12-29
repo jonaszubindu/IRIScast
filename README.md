@@ -10,3 +10,10 @@ An example of the yhat probability outputs of our trained models for Mg II h&k i
 <img src="yhat_output_example.png" alt="" width="400" height="300">
 
 The required libraries to run the notebooks are in requirements.txt and can be installed with pip install -r requirements.txt
+
+## License
+
+© 2023-2024, University of Bern, Astronomical Institute, Jonas Zbinden.
+
+[MIT](LICENSE). It does not cover the parts based on code by Brandon Panos
+(`utils_features.py` and the functions for time cuts in `utils.py`), see [NOTICE](NOTICE).

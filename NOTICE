@@ -1,0 +1,14 @@
+IRIScast
+© 2023-2024, University of Bern, Astronomical Institute, Jonas Zbinden
+
+Code by others
+--------------
+The following parts are based on code by Brandon Panos and were modified for
+this study. They are not covered by the MIT license of this repository; the
+rights to the original code stay with its author. Ask him before reusing them.
+
+- utils_features.py
+- utils.py: extract_flare_starttime, get_closest_mxflare, find_preflare_end,
+  time_cut
+
+The two notebooks also contain some lines from his notebooks and VAE code.

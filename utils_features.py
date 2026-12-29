@@ -1,3 +1,7 @@
+# Based on code by Brandon Panos, modified by Jonas Zbinden (University of Bern,
+# Astronomical Institute). Not covered by the MIT license of this repository,
+# see the NOTICE file in the root directory of this source tree.
+
 """Adopted from Brandon Panos and modified for the present study"""
 
 
